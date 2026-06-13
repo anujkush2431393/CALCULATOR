@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Geist:wght@600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-surface: #131313;
+    --color-surface-variant: #353535;
+    --color-surface-container-highest: #353535;
+    --color-surface-container-high: #2a2a2a;
+    --color-surface-container: #1f1f1f;
+    --color-surface-container-low: #1b1b1b;
+    --color-surface-container-lowest: #0e0e0e;
+    
+    --color-on-surface: #e2e2e2;
+    --color-on-surface-variant: #b9caca;
+    
+    --color-primary: #e9feff;
+    --color-on-primary: #003739;
+    --color-primary-container: #00f5ff;
+    --color-on-primary-container: #003739;
+    
+    --color-secondary: #ffbc7c;
+    --color-on-secondary: #4b2800;
+    --color-secondary-container: #fe9400;
+    --color-on-secondary-container: #4b2800;
+
+    --font-inter: "Inter", sans-serif;
+    --font-geist: "Geist", sans-serif;
+
+    --spacing-edge: 24px;
+    --spacing-keypad: 12px;
+    --spacing-display-pb: 32px;
+    --spacing-touch: 72px;
+
+    --text-label-caps: 12px;
+    --text-history-item: 18px;
+    --text-display-lg: 80px;
+    --text-display-sm: 48px;
+    --text-keypad-num: 32px;
+    --text-keypad-op: 32px;
+  }
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-inter);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
