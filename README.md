@@ -1,38 +1,84 @@
-# Google AI Studio React App
+# 🧮 Calculator App
 
-This is a React application exported from Google AI Studio, powered by Vite and styled with Tailwind CSS (v3).
+A modern and responsive Calculator App built using **React.js**, **TypeScript**, **Vite**, and **Tailwind CSS**. This application performs basic arithmetic operations with a clean and user-friendly interface.
 
-## Prerequisites
+## 🚀 Features
 
-- Node.js (v18 or newer recommended)
-- npm or yarn
+* ➕ Addition
+* ➖ Subtraction
+* ✖️ Multiplication
+* ➗ Division
+* 🧹 Clear Functionality
+* 📱 Responsive Design
+* ⚡ Fast Performance with Vite
+* 🎨 Modern UI with Tailwind CSS
 
-## Getting Started
+## 🛠️ Tech Stack
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+* React.js
+* TypeScript
+* Vite
+* Tailwind CSS
 
-2. **Set up environment variables:**
-   Create a `.env.local` file in the root directory (you can use `.env.example` as a template) and add your Gemini API key:
-   ```env
-   GEMINI_API_KEY=your_api_key_here
-   ```
+## 📂 Project Structure
 
-3. **Run the development server:**
-   ```bash
-   npm run dev
-   ```
-   This will start the local development server, typically at `http://localhost:3000`.
+```bash
+calculator-app/
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── tailwind.config.js
+├── vite.config.js
+├── package.json
+└── README.md
+```
 
-## Project Structure
+## ⚙️ Installation
 
-- `src/`: Contains the React components and main application logic (`App.tsx`, `main.tsx`).
-- `src/index.css`: The main CSS entry point, configured with Tailwind directives and custom theme variables.
-- `tailwind.config.js` & `postcss.config.js`: Tailwind CSS v3 configuration files.
-- `vite.config.js`: Configuration for the Vite build tool.
+Clone the repository:
 
-## View in AI Studio
+```bash
+git clone https://github.com/anujkush2431393/CALCULATOR.git
+```
 
-You can view the original application in Google AI Studio here: [AI Studio App](https://ai.studio/apps/f91b495d-f644-49bc-8375-f78b12d887ce)
+Navigate to the project directory:
+
+```bash
+cd CALCULATOR
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## 🎯 Future Improvements
+
+* Calculation History
+* Keyboard Support
+* Scientific Calculator Functions
+
+
+
+
+## 👨‍💻 Author
+
+**Anuj Kushwaha**
+
+GitHub: https://github.com/anujkush2431393
